@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { CustomCursor } from './components/CustomCursor';
 import { IntroScreen } from './components/IntroScreen';
 import { Navbar } from './components/Navbar';
@@ -72,6 +73,7 @@ export const App: React.FC = () => {
           <ContactSection />
         </main>
       </div>
+      <Analytics />
     </div>
   );
 };
